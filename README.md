@@ -9,6 +9,11 @@ Public health researcher working on spatial inequalities and determinants of non
 Epidemiology and public health · Non-communicable diseases · Demography ·
 GIS and health geography · Spatial econometric modelling · Spatial machine learning
 
+## Current research
+- Spatial analysis of skilled birth attendance and neonatal mortality in Bangladesh: spatial variation, risk factor identification and prediction using MICS and BDHS data
+- Spatial machine learning prediction of diabetes prevalence in Bangladesh (BDHS 2022)
+- Exposure and occurrence of skin problems across fisheries, farming, industrial and waste management sectors (BCSIR)
+  
 ## Education
 - **MSc**, Population Science and Human Resource Development, University of Rajshahi
   (CGPA 3.78/4.00, First Class, First Position)
@@ -16,6 +21,12 @@ GIS and health geography · Spatial econometric modelling · Spatial machine lea
   (CGPA 3.67/4.00, First Class, First Position)
 - Master's thesis: *Assessing the impact of environmental and socioeconomic
   determinants on diabetes prevalence in Bangladesh using spatial machine learning models*
+
+## Experience
+- **Postgraduate Research Fellow**, BCSIR, Rajshahi (2026 to present)
+- **Research Assistant**, University of Rajshahi (2023 to 2024), project on time and
+  regional transition of NCDs in Bangladesh
+- **Assistant Trainer**, Basic Computer Training Program, University of Rajshahi (2024 to 2025)
 
 ## Publications
 - Asha MJF, Kibria MK, Rahman MA, Nasrin SO, Mondol DK, Rana MS, et al.
@@ -49,6 +60,9 @@ GIS and health geography · Spatial econometric modelling · Spatial machine lea
 ## Skills
 R · Python · Stata · SPSS · GIS and remote sensing · Spatial econometrics ·
 Machine learning (Random Forest, XGBoost, SVM)
+
+## Collaboration
+Open to research collaboration in spatial epidemiology, NCDs and geospatial machine learning.
 
 ## Connect
 [ORCID](https://orcid.org/0009-0009-5037-1903) ·
