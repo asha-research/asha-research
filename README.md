@@ -40,7 +40,7 @@ GIS and health geography · Spatial econometric modelling · Spatial machine lea
 - Merit-based scholarship (BSc), University of Rajshahi
 
 ## Conferences
-- 2nd International Conference on Physical Sciences (ICPS-2026), oral presentation (2026)
+- 2nd International Conference on Physical Sciences (ICPS-2026), oral presentation (2026) · [Slides](https://github.com/asha-research/conference-presentations/blob/main/894-Jannatul.pptx)
 - International Antalya Scientific Research and Innovative Studies Congress, Türkiye (2025)
 - 1st International Conference on Geosciences for Achieving SDGs (2025)
 - International Conference on Science and Technology Towards 4IR, University of Rajshahi (2023)
