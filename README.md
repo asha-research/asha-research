@@ -1,6 +1,6 @@
 # Most. Jannatul Fardos Asha
 
-Postgraduate Research Fellow, Oils, Fats and Waxes Research Division,
+Postgraduate Research Fellow at Oils, Fats and Waxes Research Division,
 Bangladesh Council of Scientific and Industrial Research (BCSIR), Rajshahi
 
 Public health researcher working on spatial inequalities and determinants of non-communicable diseases and maternal and child health in Bangladesh, using geospatial analysis and spatial machine learning.
